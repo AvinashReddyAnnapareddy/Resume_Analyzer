@@ -1,0 +1,67 @@
+/* App-specific overrides (index.css contains the primary theme) */
+
+.app-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.app-title-glow {
+  background: linear-gradient(135deg, #ffffff 0%, var(--primary) 50%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.history-card {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.history-info {
+  flex-grow: 1;
+}
+
+.analysis-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.results-header-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .results-header-grid {
+    grid-template-columns: 180px 1fr;
+  }
+}
+
+.result-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.result-list-icon {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.custom-bullet-list {
+  list-style: none;
+}
